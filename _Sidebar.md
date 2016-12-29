@@ -1,0 +1,12 @@
+* [Home](https://github.com/pyraxo/iris/wiki)
+* [Getting Started](Usage)
+* Usage
+   * [Plugins](Plugins)
+       * [Commander](Plugins#Commander)
+       * [Router](Plugins#Router)
+       * [Bridge](Plugins#Bridge)
+   * [Components](Components)
+       * [Commands](Components#Commands)
+       * [Modules](Components#Modules)
+       * [Middleware](Components#Middleware)
+       * [Container](Components#Container)
