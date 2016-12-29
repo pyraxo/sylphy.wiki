@@ -11,3 +11,16 @@ $ npm install --save pyraxo/iris
 ```
 
 If you don't want to use any built-in plugins, you may run the above command with the `--no-optional` flag.
+
+#### Example
+```js
+const Bot = require('iris')
+
+const client = new Bot({
+  token: 'your token here'
+})
+
+client.register('commands', 'path/to/commands')
+
+client.run()
+```
