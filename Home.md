@@ -1,7 +1,7 @@
 <div align="center">
   <h1>
     <br>
-    sylphy
+    Sylphy
     <br>
   </h1>
   <h4>The better Discord bot framework</h4>
@@ -18,7 +18,7 @@
 * [Tatsumaki](https://tatsumaki.xyz), a multi-purpose social Discord bot
 * [haru](https://pyraxo.moe/haru), everyone's favourite idol and part-time bot
 
-**iris** is an advanced, efficient and highly customisable framework for Discord command bots written in Node.js
+**Sylphy** is an advanced, efficient and highly customisable framework for Discord command bots written in Node.js
 
 ## License
 Copyright (C) 2017  Pyraxo
