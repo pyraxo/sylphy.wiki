@@ -7,14 +7,14 @@ As the bot framework extends the [Eris](https://github.com/abalabahaha/Eris) cli
 
 # Usage
 ```bash
-$ npm install --save pyraxo/iris
+$ npm install --save sylphy
 ```
 
 If you don't want to use any built-in plugins, you may run the above command with the `--no-optional` flag.
 
 ## Example
 ```js
-const Bot = require('iris')
+const Bot = require('sylphy')
 
 const client = new Bot({
   token: 'your token here'
