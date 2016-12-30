@@ -108,7 +108,10 @@ client.register('commands', SomeCommand)
 ### Custom Plugins
 Custom plugin support is available as long as the added plugins follow certain criteria:
 * Must be a class
-* Must contain the `register()` and `unregister()` methods, to which any number of arguments can be passed
+* Must contain the following methods, to which any number of arguments can be passed:
+  * `register()`, `unregister()`
+  * `load()`, `unload()`,
+  * `run()`
 
 To add a custom plugin:
 ```js
