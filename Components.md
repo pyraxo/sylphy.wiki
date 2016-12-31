@@ -1,7 +1,7 @@
 # Components
 Plugins handle certain components that players can choose to add. For example, the **Commander** plugin makes use of **Commands**, which could be a class, function or object depending on the user's preference.
 
-**All built-in components have a built-in utility class containing various special methods. Do read the docs.**
+**All built-in components are utility classes containing various special methods. Do read the documentation for more information.**
 
 ## Commands
 Text commands are specially formatted messages that Discord users can send. Bots will then carry out tasks according to the issued command. Most commands follow this format:
@@ -14,9 +14,9 @@ e.g. !help ping
 Each **Command** component corresponds to a text command. Commands can be a class, function or object.
 
 Commands must include:
-* `triggers` - An array of triggers, where the first is the main trigger while the rest are aliases
+* `triggers` - An array of triggers, where the first is the main trigger (i.e. command name) while the rest are aliases
 * `execute` - A function that should accept a **Container** object as the first argument
-* `group` - An *optional* string referencing the group of the command
+* `group` - An *optional* string referencing the group of the command, defaults to 'none'
 
 ## Modules
 **Modules** are classes or objects containing methods that listen to specific events the client emits.
