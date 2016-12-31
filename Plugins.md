@@ -112,10 +112,11 @@ client.register('commands', SomeCommand)
 ### Custom Plugins
 Custom plugin support is available as long as the added plugins follow certain criteria:
 * Must be a class
-* Must contain the following methods, to which any number of arguments can be passed:
-  * `register()`, `unregister()`
-  * `reload()`
-  * `run()`, `stop()`
+* Should contain the following methods, to which any number of arguments can be passed:
+  * `register()`, `unregister()` - called when `client.register()` and `client.unregister()` is run
+  * `run()` - called when `client.run()` and `client.stop()` is run
+  * `reload()` - use this to reload files in cache (usually for file paths)
+  * `stop()` - use this when you want to stop the plugin from running
 
 To add a custom plugin:
 ```js
