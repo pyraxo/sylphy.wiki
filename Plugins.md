@@ -111,7 +111,7 @@ Custom plugin support is available as long as the added plugins follow certain c
 * Must contain the following methods, to which any number of arguments can be passed:
   * `register()`, `unregister()`
   * `reload()`
-  * `run()`
+  * `run()`, `stop()`
 
 To add a custom plugin:
 ```js
