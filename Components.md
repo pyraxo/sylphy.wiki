@@ -43,6 +43,8 @@ Example module object:
 
 **IMPORTANT**: The purpose of middleware is to investigate the *nature of a message*, that is, how it's run, whether it's a command, etc. It should not be used for checking the *nature of the command*, such as whether a user has enough permissions to execute the message's respective text command - such checks should be done in the **Command** components themselves.
 
+In other words, middleware are used to check *if a user is executing a command, not if a user can execute the command*.
+
 Middleware must include:
 * `name` - A string containing the name of the middleware
 * `priority` - A number referencing the priority to run the middleware. A lower number means it will be run earlier.
