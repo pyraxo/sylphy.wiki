@@ -49,9 +49,11 @@ Middleware must include:
 ## Container
 **Containers** are special objects containing properties that are passed around as a context. Among the default plugins, the **Commander** and **Bridge** plugins use them, and the **Commands** and **Middleware** components will be passed a **Container** as an argument, where they can modify and add properties to the container.
 
-A default unmodified container contains:
+A default unmodified container will contain:
 * `msg` - A message object
 * `client` - The client instance
+
+Optionally, it may also contain some of the built-in plugins:
 * `commands` - A **Commander** instance
 * `modules` - A **Router** instance
 * `middleware` - A **Bridge** instance
