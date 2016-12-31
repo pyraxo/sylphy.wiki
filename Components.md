@@ -41,7 +41,7 @@ Example module object:
 ## Middleware
 **Middleware** are objects that receive a **Container** object, insert or modify its elements, and resolve the container. Middleware are chained together and executed according to their priority number.
 
-**IMPORTANT**: The purpose of middleware is to investigate the *nature of a message*, that is, how it's run, whether it's a command, etc. It should not be used for checking the *nature of the command*, such as whether a user has enough permissions to execute the message's respective text command.
+**IMPORTANT**: The purpose of middleware is to investigate the *nature of a message*, that is, how it's run, whether it's a command, etc. It should not be used for checking the *nature of the command*, such as whether a user has enough permissions to execute the message's respective text command - such checks should be done in the **Command** components themselves.
 
 Middleware must include:
 * `name` - A string containing the name of the middleware
