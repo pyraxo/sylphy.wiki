@@ -6,6 +6,8 @@ Plugins can be added via external modules; several have already been included in
 ## Commander
 The **Commander** plugin allows **Commands** to be executed. When a successful command is called, the Commander will execute the corresponding command functions.
 
+Recommended to be used with the **Bridge** plugin.
+
 Example usage:
 ```js
 const filepath = 'path/to/commands'
@@ -70,6 +72,8 @@ client.register('modules', modules)
 
 ## Bridge
 The **Bridge** plugin maintains a chain of **Middleware**, passing messages through each middleware function and resolving a **Container** object.
+
+Requires **Commander** to work properly.
 
 Example usage:
 ```js
