@@ -18,6 +18,21 @@ Commands must include:
 * `execute` - A function that should accept a **Container** object as the first argument
 * `group` - An *optional* string referencing the group of the command, defaults to 'none'
 
+### Command Utility
+```js
+const { Command } = require('sylphy')
+
+class TestCommand extends Command {
+  constructor (...args) {
+    super(...args, {
+      name: 'test',
+      aliases: ['t', 'testing'],
+      cooldown: 5
+    }
+  }
+}
+```
+
 ## Modules
 **Modules** are classes or objects containing methods that listen to specific events the client emits.
 
