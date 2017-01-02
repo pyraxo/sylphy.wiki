@@ -11,3 +11,5 @@
     * [Modules](Components#Modules)
     * [Middleware](Components#Middleware)
     * [Container](Components#Container)
+* [Classes](Classes)
+    * [Commands](Classes#Commands)
