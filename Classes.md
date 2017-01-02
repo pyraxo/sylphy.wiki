@@ -1,3 +1,5 @@
+As always, refer to the [documentation](https://pyraxo.github.io/sylphy/index.html) to see a full list of options.
+
 ## Command
 ```js
 const { Command } = require('sylphy')
