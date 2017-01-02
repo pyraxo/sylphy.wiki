@@ -32,4 +32,5 @@ First of all, this command is run like `!test <someArg> [someNumber]`
 
 If the first argument isn't a string matching `test`, the bot will reply an error without `handle()` needing to check. Likewise, the bot will give an error response without you needing to check if the second *optional* argument isn't a number less than or equal than 10.
 
-Once the command is executed successfully, the responder will send a response like this: `ℹ️  |  **pyraxo**, testing`
+Once the command is executed successfully, the responder will send a response like this:<br/>
+`ℹ️  |  **pyraxo**, testing`
