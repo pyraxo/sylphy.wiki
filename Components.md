@@ -18,21 +18,6 @@ Commands must include:
 * `execute` - A function that should accept a **Container** object as the first argument
 * `group` - An *optional* string referencing the group of the command, defaults to 'none'
 
-### Command Utility
-```js
-const { Command } = require('sylphy')
-
-class TestCommand extends Command {
-  constructor (...args) {
-    super(...args, {
-      name: 'test',
-      aliases: ['t', 'testing'],
-      cooldown: 5
-    }
-  }
-}
-```
-
 ## Modules
 **Modules** are classes or objects containing methods that listen to specific events the client emits.
 
@@ -76,3 +61,33 @@ Optionally, it may also contain some of the built-in plugins:
 * `commands` - A **Commander** instance
 * `modules` - A **Router** instance
 * `middleware` - A **Bridge** instance
+
+## Responder
+A **Responder** is a helper class supplied to the 2nd argument of `handle()` in the **built-in Command class**.
+
+Responder saves the message to reply to so no channel ID is required. It consists of several utility methods and is meant to be chained like so:
+
+```js
+responder
+.format(['emoji:information_source', 'bold'])
+.file('test.jpg', buf)
+.embed({ description: 'hai')
+.reply('yes')
+```
+
+In the above example, a message will be sent to the channel where the text command is sent, with a file attachment named `test.jpg`, an embed with a `description` of `hai`, looking like `ℹ️  |  **pyraxo, hai**`.
+
+The other methods include:
+* `clear()` - Clears all current formats, *not chainable*
+* `t()` - Parses a string and replaces all `{{tags}}` with the corresponding tags, *not chainable*
+* `send()` - Sends a normal formatted response
+* `reply()` - Sends a response prefixed with `**authorName**, `
+* `success()` - `reply()`, but additionally prefixed with `emoji:white_check_mark`
+* `error()` - `reply()`, but additionally prefixed with `emoji:negative_squared_check_mark`
+* `typing()` - Sends `Bot is typing...` to the message channel, *not chainable*
+* `dialog(dialogs, options = {})` - Creates a menu, with an array of `CommandUsage` objects as first argument and options object as second
+  * options.tries - Number of tries for the menu if the user gives an invalid response, default to **10**
+  * options.time - Number of seconds for the menu to stay open, default to **60**
+  * options.filter - Function receiving a Eris Message object and returning a boolean
+  * options.cancel - String to cancel the menu
+* `selection(selections, options = {})` - Creates a numbered selection menu, with an array of choices to display
