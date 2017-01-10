@@ -36,3 +36,14 @@ If the first argument isn't a string matching `test`, the bot will reply an erro
 
 Once the command is executed successfully, the responder will send a response like this:<br/>
 `ℹ️  |  **pyraxo**, testing`
+
+## Module
+Modules are classes that route events to their methods. They may also contain methods that can be called on by commands (via `modules.get('moduleName')`).
+
+```js
+events: {
+  eventName: 'methodName'
+}
+
+// client.on('eventName', ...) will route to Module[eventName]
+```
