@@ -1,4 +1,3 @@
-# Components
 Plugins handle certain components that players can choose to add. For example, the **Commander** plugin makes use of **Commands**, which could be a class, function or object depending on the user's preference.
 
 **All built-in components are utility classes containing various special methods. Do read the documentation for more information.**
@@ -113,3 +112,10 @@ In both CommandUsage objects, the `bot`, `min` and `max` keys are unique to thei
 The first and second arguments will be handled using the `member` and `amount` resolvers respectively.
 
 An example used in the **Command** utility class can be found [here](../Classes#Commands).
+
+## Resolver
+**Resolver** objects handle the parsing of message contents and output an object mapping the arguments to the **CommandUsage** name.
+
+They each contain a `type` string and `resolve` method, which takes in a string, argument options (e.g. `bot`, `min`, `max` as shown above) and an Eris Message object.
+
+To see the default supported resolvers and their options, see [here](https://github.com/pyraxo/sylphy/src/resolvers).
