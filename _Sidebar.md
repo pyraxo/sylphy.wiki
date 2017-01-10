@@ -11,5 +11,8 @@
     * [Modules](Components#Modules)
     * [Middleware](Components#Middleware)
     * [Container](Components#Container)
+    * [Responder](Components#Responder)
+    * [CommandUsage](Components#CommandUsage)
+    * [Resolver](Components#Resolver)
 * [Classes](Classes)
     * [Commands](Classes#Commands)
