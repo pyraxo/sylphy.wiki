@@ -10,7 +10,10 @@ As the bot framework extends the [Eris](https://github.com/abalabahaha/Eris) cli
 $ npm install --save sylphy
 ```
 
-If you don't want to use any built-in plugins, you may run the above command with the `--no-optional` flag.
+## Optional Dependencies
+* `bluebird` - faster Promise library
+* `eventemitter3` - better EventEmitter library
+* and other optional Eris libraries
 
 ## Example
 ```js
@@ -18,6 +21,7 @@ const Bot = require('sylphy')
 
 const client = new Bot({
   token: 'your token here'
+  // add Eris Client options here
 })
 
 client.register('commands', 'path/to/commands')
