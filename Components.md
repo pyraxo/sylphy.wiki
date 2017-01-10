@@ -93,3 +93,8 @@ The other methods include:
   * options.filter - Function receiving a Eris Message object and returning a boolean
   * options.cancel - String to cancel the menu
 * `selection(selections, options = {})` - Creates a numbered selection menu, with an array of choices to display
+
+## CommandUsage
+A **CommandUsage** object holds the requirements of an argument in a text command. In other words, it will be used for parsing message content arguments (split by whitespace), such as in the **Command** utility class (which will supply parsed arguments as `container.args` in `handle()`) or **Responder** class.
+
+A CommandUsage object can hold many values, which will be used by **Resolver** functions to determine *how* to parse the argument.
