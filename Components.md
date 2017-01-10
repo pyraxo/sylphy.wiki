@@ -118,4 +118,4 @@ An example used in the **Command** utility class can be found [here](../Classes#
 
 They each contain a `type` string and `resolve` method, which takes in a string, argument options (e.g. `bot`, `min`, `max` as shown above) and an Eris Message object.
 
-To see the default supported resolvers and their options, see [here](https://github.com/pyraxo/sylphy/src/resolvers).
+To see the default supported resolvers and their options, see [here](https://github.com/pyraxo/sylphy/tree/master/src/resolvers).
