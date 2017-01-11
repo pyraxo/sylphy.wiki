@@ -1,5 +1,4 @@
-# Plugins
-The framework consists of plugins that extend the functionality of the Discord client.
+This framework consists of plugins that extend the functionality of the Discord client.
 
 Plugins can be added via external modules; several have already been included in the framework.
 
@@ -36,7 +35,8 @@ const commands = [
 
 client
 .register('commands', commands)
-.register('commands', filepath)
+.register('commands', filepath, { groupedCommands: true })
+// groupedCommands should be true if you're grouping commands in folders
 ```
 
 ## Router
