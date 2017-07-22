@@ -111,7 +111,7 @@ In both CommandUsage objects, the `bot`, `min` and `max` keys are unique to thei
 
 The first and second arguments will be handled using the `member` and `amount` resolvers respectively.
 
-An example used in the **Command** utility class can be found [here](../Classes#Commands).
+An example used in the **Command** utility class can be found [here](../wiki/Classes#Commands).
 
 ## Resolver
 **Resolver** objects handle the parsing of message contents and output an object mapping the arguments to the **CommandUsage** name.
