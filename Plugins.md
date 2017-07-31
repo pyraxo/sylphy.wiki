@@ -63,7 +63,7 @@ const modules = [
     events: {
       guildCreate: 'newGuild'
     },
-    newGuild: (guild) => console.log(`New guild: ${guild.name}`)
+    newGuild: (client, guild) => console.log(`New guild: ${guild.name}`)
   }
 ]
 
