@@ -1,5 +1,5 @@
 # Requirements
-* **Node.js 6+**
+* **Node.js 8.0.0+**
 
 A firm grasp of **ES6 + async/await** syntax is optional but recommended.
 
