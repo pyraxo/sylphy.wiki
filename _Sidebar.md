@@ -15,5 +15,5 @@
     * [CommandUsage](Components#CommandUsage)
     * [Resolver](Components#Resolver)
 * [Classes](Classes)
-    * [Command](Classes#Commands)
-    * [Module](Classes#Modules)
+    * [Command](Classes#Command)
+    * [Module](Classes#Module)
