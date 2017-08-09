@@ -42,6 +42,8 @@ client
 ## Router
 The **Router** plugin takes care of **Modules** by routing event arguments to the corresponding modules' methods.
 
+Object modules (modules that don't use the Module class) have the client supplied as the last argument in event invokers.
+
 Example usage:
 ```js
 class BanModule extends Module {
@@ -63,7 +65,7 @@ const modules = [
     events: {
       guildCreate: 'newGuild'
     },
-    newGuild: (client, guild) => console.log(`New guild: ${guild.name}`)
+    newGuild: (guild, client) => console.log(`New guild: ${guild.name}`)
   }
 ]
 
