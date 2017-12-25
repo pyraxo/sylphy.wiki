@@ -17,6 +17,7 @@
 ### Used by
 * [Tatsumaki](https://tatsumaki.xyz), a multi-purpose social Discord bot
 * [haru](https://pyraxo.moe/haru), everyone's favourite idol and part-time bot
+* [satomi](https://github.com/stellarsdev/satomi), a fun Discord bot to add some life to your Discord server 
 
 **Sylphy** is an advanced, efficient and highly customisable framework for Discord command bots written in Node.js
 
